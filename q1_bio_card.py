@@ -1,0 +1,16 @@
+def run():
+    name = input("Enter name: ")
+    age = input("Enter age: ")
+    course = input("Enter course: ")
+    college = input("Enter college: ")
+    email = input("Enter email: ")
+
+    print("\n╔════════════════════════════════╗")
+    print("║       STUDENT BIO CARD         ║")
+    print("╠════════════════════════════════╣")
+    print(f"║ Name    : {name:<15}        ║")
+    print(f"║ Age     : {age} years           ║")
+    print(f"║ Course  : {course:<15}        ║")
+    print(f"║ College : {college:<15}        ║")
+    print(f"║ Email   : {email:<15}        ║")
+    print("╚════════════════════════════════╝")
