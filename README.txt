@@ -1,5 +1,5 @@
 Python Basics Assignment
-Name: [Your Name]
+Name: Sanjana D - Generative AI Intern
 Questions Attempted: 1-20
 
 Instructions:
